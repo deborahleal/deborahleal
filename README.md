@@ -9,7 +9,6 @@
 
 <p align="left">Desde que comecei minha jornada na computação, me encantei pelo poder de transformar ideias em realidade através do código. Hoje meu caminho une três paixões: <b>teoria de controle</b>, <b>hardware</b> e <b>software</b>. Gosto de modelar um processo, entender como ele se comporta e então projetar o controlador que faz ele funcionar do jeito certo, seja numa simulação no MATLAB ou num ESP32 instalado no campo.</p>
 
-<p align="left">Estou finalizando a graduação em Engenharia da Computação na UFRPE (Unidade Acadêmica de Belo Jardim) e meu próximo passo é o <b>mestrado na área de controle</b>. Meu sonho é seguir para o doutorado e para a sala de aula. 👩‍🏫</p>
 
 ###
 
