@@ -1,4 +1,4 @@
-<h1 align="center">🌟 Olá, eu sou a Déborah Camilly! 🚀</h1>
+<h1 align="center">🌟 Olá, eu sou  Déborah Camilly! 🚀</h1>
 
 <p align="center">
   <b>Engenharia da Computação · UFRPE / UABJ</b><br>
